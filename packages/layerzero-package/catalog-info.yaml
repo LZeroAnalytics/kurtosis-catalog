@@ -4,9 +4,9 @@ metadata:
   name: layerzero-package
   description: Kurtosis package for LayerZero integration
   annotations:
-    github.com/project-slug: LZeroAnalytics/layerzero-package
-    backstage.io/view-url:    https://github.com/LZeroAnalytics/layerzero-package
-    backstage.io/techdocs-ref: url:https://raw.githubusercontent.com/LZeroAnalytics/layerzero-package/refs/heads/master/README.md
+    github.com/project-slug: 0xBloctopus/layerzero-package
+    backstage.io/view-url:    https://github.com/0xBloctopus/layerzero-package
+    backstage.io/techdocs-ref: url:https://raw.githubusercontent.com/0xBloctopus/layerzero-package/refs/heads/master/README.md
 spec:
   type: Cross-chain
   lifecycle: production
